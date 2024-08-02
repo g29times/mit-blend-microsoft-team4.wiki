@@ -6,15 +6,5 @@
   数据：  
     https://www.kaggle.com/code/vad13irt/plant-disease-classification/input
 
-# 组织
-  我们计划小组使用git统一编程，分工如下：
-  1.  
-  2.  
-  3.   
-  4.   
-  5.  
-  6.   
-
-# 编程
-  我们使用[PyTorch](https://pytorch.org/)框架 
-  并在[Google Colab](https://colab.research.google.com/)运行代码
+# 资料
+  Open Images Challenge第二名小组的解决方案 https://arxiv.org/pdf/1809.00778
