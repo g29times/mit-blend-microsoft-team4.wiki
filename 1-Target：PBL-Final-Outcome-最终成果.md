@@ -41,3 +41,8 @@ cited in the research are typically listed in this
 section.
 
 <img width="964" alt="image" src="https://github.com/user-attachments/assets/58cd5f34-217d-4827-8412-df278532f68c">
+
+# 演讲分工
+
+# 演讲排练
+8-5、6、7
