@@ -6,5 +6,5 @@ Welcome to the mit-blend-microsoft-team4 wiki!
 
 [第三部分：方法](https://github.com/g29times/mit-blend-microsoft-team4/wiki/3-Method-%E6%96%B9%E6%B3%95)
 
-[第四部分：结论](https://github.com/g29times/mit-blend-microsoft-team4/wiki/1-Target%EF%BC%9APBL-Final-Outcome-%E6%9C%80%E7%BB%88%E6%88%90%E6%9E%9C)
+[第四部分：结论](https://github.com/g29times/mit-blend-microsoft-team4/wiki/4-Result)
 
