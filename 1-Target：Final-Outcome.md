@@ -1,4 +1,4 @@
-# Poster的组成部分
+# Final Outcome 最终成果 Poster的组成部分
 ● Title:
 The title should be concise and clearly
 convey the main topic or focus of the research.
